@@ -1,4 +1,4 @@
-# Grade-8
+# richardwidodo2012-collab
 # Hi, I'm Richard 👋
 
 Welcome to my GitHub profile. I’m currently a student who is learning programming and technology. I enjoy creating small projects and discovering new things in the coding world.
